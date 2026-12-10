@@ -2,6 +2,37 @@
 
 Track EnvLink's evolution through our complete release history. From major security improvements to minor bug fixes, stay updated with all changes.
 
+## v4.0.1
+
+_Released: January 2, 2025_
+
+<details>
+<summary><strong>Maintenance & Bug Fixes</strong></summary>
+
+**Dependency Updates:**
+
+- Updated `glob` package to latest version for improved file pattern matching
+- Updated `esbuild` to latest version for faster builds and better JavaScript parsing
+- Bumped multiple minor dependencies for security and stability improvements
+
+**Configuration Improvements:**
+
+- Updated Biome schema version from 2.3.7 to 2.6.10
+- Modernized linter configuration: replaced deprecated `recommended` field with `preset` standard
+- Fixed import syntax for `express-rate-limit` to align with latest version
+
+</details>
+
+<details>
+<summary><strong>Benefits</strong></summary>
+
+- Improved build performance and reliability
+- Better compatibility with latest Node.js versions
+- Enhanced code quality tooling with updated Biome configuration
+- Reduced dependency vulnerabilities through routine updates
+
+</details>
+
 ## v4.0.0
 
 _Released: October 22, 2026_
