@@ -4,7 +4,7 @@
   "description": "Secure and anonymous environment file sharing CLI",
   "main": "./dist/index.js",
   "bin": {
-    "envlink": "./dist/index.js"
+    "envlink": "dist/index.js"
   },
   "scripts": {
     "dev": "NODE_ENV=development tsx -r tsconfig-paths/register --watch ./src/index.ts",
