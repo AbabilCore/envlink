@@ -1,4 +1,4 @@
-import rateLimit from "express-rate-limit";
+import { rateLimit } from "express-rate-limit";
 import { HTTP_CODE } from "@/constants";
 
 export const createEnvLinkLimiter = rateLimit({
